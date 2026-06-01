@@ -1,0 +1,111 @@
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  background-color: #121212;
+  color: #ffffff;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+header {
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+/* RESPONSIVE DESIGN: 1 column on mobile, 4 columns on desktop screens */
+.movie-responsive-grid {
+  display: grid;
+  grid-template-columns: repeat(1, 1fr); /* Mobile default */
+  gap: 20px;
+}
+
+@media (min-width: 600px) {
+  .movie-responsive-grid {
+    grid-template-columns: repeat(2, 1fr); /* Tablets */
+  }
+}
+
+@media (min-width: 1000px) {
+  .movie-responsive-grid {
+    grid-template-columns: repeat(4, 1fr); /* Desktop View */
+  }
+}
+
+/* Card Styles */
+.movie-card {
+  background-color: #1e1e1e;
+  border-radius: 8px;
+  padding: 20px;
+  cursor: pointer;
+  transition: transform 0.2s, background-color 0.2s;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  border: 1px solid #333;
+}
+
+.movie-card:hover {
+  transform: translateY(-5px);
+  background-color: #252525;
+  border-color: #555;
+}
+
+.movie-tagline {
+  font-style: italic;
+  color: #aaaaaa;
+  font-size: 0.9rem;
+  margin: 10px 0;
+}
+
+.rating {
+  margin-top: auto;
+  font-weight: bold;
+  color: #ffcc00;
+}
+
+/* Screen 2: Movie Details View Styles */
+.movie-detail-card {
+  background-color: #1e1e1e;
+  padding: 40px;
+  border-radius: 12px;
+  margin-top: 20px;
+  border: 1px solid #333;
+}
+
+.tagline {
+  font-style: italic;
+  color: #bbbbbb;
+  font-size: 1.2rem;
+}
+
+.detail-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+  margin: 20px 0;
+  font-size: 1.1rem;
+}
+
+.back-btn {
+  background-color: #333;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+.back-btn:hover {
+  background-color: #444;
+}
+
+.loading {
+  text-align: center;
+  font-size: 1.5rem;
+  margin-top: 50px;
+}
